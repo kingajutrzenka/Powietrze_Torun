@@ -1,31 +1,31 @@
 {
   "station_id": 145,
   "station": "Toruń, ul. Wały gen. Sikorskiego",
-  "level": 1,
-  "category": "Dobry",
-  "measured_at": "2026-12-10T10:00:00+01:00",
-  "updated_at": "2026-12-10T10:41:31+01:00",
+  "level": 0,
+  "category": "Bardzo dobry",
+  "measured_at": "2026-12-11T04:00:00+01:00",
+  "updated_at": "2026-12-11T04:31:24+01:00",
   "stations": [
     {
       "station_id": 145,
       "station": "Toruń, ul. Wały gen. Sikorskiego",
-      "level": 1,
-      "category": "Dobry",
-      "measured_at": "2026-12-10T10:00:00+01:00"
+      "level": 0,
+      "category": "Bardzo dobry",
+      "measured_at": "2026-12-11T04:00:00+01:00"
     },
     {
       "station_id": 206,
       "station": "Toruń, ul. Dziewulskiego",
       "level": 0,
       "category": "Bardzo dobry",
-      "measured_at": "2026-12-10T09:00:00+01:00"
+      "measured_at": "2026-12-11T03:00:00+01:00"
     },
     {
       "station_id": 208,
       "station": "Toruń, ul. Przy Kaszowniku",
-      "level": 1,
-      "category": "Dobry",
-      "measured_at": "2026-12-10T10:00:00+01:00"
+      "level": 0,
+      "category": "Bardzo dobry",
+      "measured_at": "2026-12-11T04:00:00+01:00"
     }
   ],
   "source": "GIOŚ – Główny Inspektorat Ochrony Środowiska"
